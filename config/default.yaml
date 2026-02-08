@@ -1,0 +1,37 @@
+# Research Trend Analysis Configuration
+# ======================================
+
+# Path to the CSV file containing research keywords.
+# The CSV must have columns: "Category" and "Research Keyword".
+keywords_csv: "data/sample_keywords.csv"
+
+# Year range for publication trend queries (inclusive).
+year_start: 2020
+year_end: 2025
+
+# Output directory for results (charts, JSON, Excel).
+output_dir: "results"
+
+# Semantic Scholar API settings
+api:
+  # Base URL for the Semantic Scholar Graph API.
+  base_url: "https://api.semanticscholar.org/graph/v1/paper/search"
+  # User-Agent header for polite identification.
+  user_agent: "ResearchTrendAnalysis/1.0 (mailto:user@example.com)"
+  # Delay in seconds between consecutive API requests.
+  request_delay: 1.0
+  # Delay in seconds when rate-limited (HTTP 429).
+  rate_limit_delay: 10
+  # Maximum number of retries on rate-limit responses.
+  max_retries: 10
+
+# Visualization settings
+chart:
+  # Figure width and height in inches.
+  fig_width: 12
+  fig_height: 6
+  # Bar color (hex).
+  bar_color: "#2c7fb8"
+  # Font sizes.
+  title_fontsize: 14
+  label_fontsize: 12
